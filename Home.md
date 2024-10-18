@@ -19,10 +19,10 @@ Le client est Monsieur Gourmet, ainsi que son équipe de salle.
 Le prestataire est le groupe 2TL2-7.
 
 ## V. Cible/Utilisateurs
-Le produit est destiné à Monsieur Gourmet ainsi qu’à son équipe de salle, principalement son maître d’hôtel et de temps en temps son comptable pour jeter un œil.
+Le produit est destiné à Monsieur Gourmet ainsi qu’à son équipe de salle, principalement son maître d’hôtel, son équipe de cuisine pour les commandes et enfin de temps en temps son comptable pour y jeter un œil.
 
 ## VI. Demandes fonctionnelles
-
+La plus grande priorité est la gestion des tables et des réservations, après vient la gestion des commandes et pour finir la gestion des statistiques. Toutes les fonctionnalités étant liées permettront à Monsieur Gourmet et son équipe en salle et en cuisine une meilleure efficacité ainsi qu’une meilleure satisfaction du client.
 ### Gestion des réservations
 - Monsieur Gourmet et son équipe doivent être capables de faire une réservation, ainsi que de la modifier ou de l’annuler.  
   Cela permettra au personnel de mieux organiser leur plan de table et augmentera l’efficacité du restaurant même lors d’une modification ou d’une annulation de rendez-vous.  
