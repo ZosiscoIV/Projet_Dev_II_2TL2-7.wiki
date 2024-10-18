@@ -22,11 +22,31 @@ Le prestataire est le groupe 2TL2-7.
 Le produit est destiné à Monsieur Gourmet ainsi qu’à son équipe de salle, principalement son maître d’hôtel et de temps en temps son comptable pour jeter un œil.
 
 ## VI. Demandes fonctionnelles
-- a) Monsieur Gourmet et son équipe doivent être capable de faire une réservation, ainsi que de la modifiée ou de l’annulée. On doit également pouvoir accéder aux informations du client (nom, numéro de téléphone, date, heure et le nombre de personnes de la réservation) pour pouvoir le contacter au besoin.
-- b) La salle devra être représentée comme dans le restaurant. On doit pouvoir distinguer quelles tables sont libres, occupées ou en nettoyage grâce à un code couleur par exemple.
-- c) Les commandes doivent être associées à la table correspondante et il faut pouvoir savoir rapidement si elles sont en préparation, prêtes, ou servies pour faciliter la gestion en cuisine.
-- d) Il aimerait qu’il y ait possibilité de regrouper des tables pour les grandes réservations.
-- e) Il voudrait également un petit tableau de bord pour faire des statistiques du nombre de tables occupées chaque soir ainsi que du nombre de commandes passées.
+
+### Gestion des réservations
+- Monsieur Gourmet et son équipe doivent être capables de faire une réservation, ainsi que de la modifier ou de l’annuler.  
+  Cela permettra au personnel de mieux organiser leur plan de table et augmentera l’efficacité du restaurant même lors d’une modification ou d’une annulation de rendez-vous.  
+  Le client pourra être reçu plus rapidement lors de sa venue, ce qui améliorera son expérience.  
+- On doit également pouvoir accéder aux informations du client (nom, numéro de téléphone, date, heure et le nombre de personnes de la réservation) pour pouvoir le contacter au besoin.  
+  L’accès aux données permettra une meilleure réactivité du personnel envers le client.
+
+### Gestion des tables
+- La salle devra être représentée comme dans le restaurant.  
+  Les serveurs sauront exactement à quelle table appartient le plat, ce qui augmentera la rapidité du service et donc la satisfaction du client.  
+- On doit pouvoir distinguer quelles tables sont libres, occupées ou en nettoyage grâce à un code couleur.  
+  Les serveurs seront plus réactifs lors d’un nettoyage de table et les clients devront moins attendre pour connaître la disponibilité d’une place.  
+- Il doit être possible de regrouper des tables pour les grandes réservations.  
+  Cela servira à une meilleure organisation de la salle et permettra à l’équipe de salle de se préparer avant l’arrivée des clients.
+
+### Gestion des commandes
+- Les commandes doivent être associées à la table correspondante. Il doit être possible de savoir rapidement si elles sont en préparation, prêtes ou servies pour faciliter la gestion en salle et en cuisine.  
+  En cuisine, ils pourront mieux s’organiser pour sortir tous les plats d’une commande en même temps.  
+  L’équipe de salle aura un meilleur suivi des commandes et saura où chacune d’elles doit aller.
+
+### Gestion des statistiques
+- Il doit y avoir un tableau de bord pour les statistiques du nombre de tables occupées chaque soir ainsi que du nombre de commandes passées.  
+  Cela permettra à Monsieur Gourmet d’avoir un aperçu de la rentabilité du jour, du nombre de couverts par table, et de voir quels plats ont eu le plus de succès. Cela facilitera les débriefs avec son personnel pour améliorer la gestion en cuisine et en salle au besoin.
+
 
 ## VII. Contraintes
 Le système doit être facile à prendre en main et les données doivent être sauvegardées en local et ne pas quitter le restaurant.  
