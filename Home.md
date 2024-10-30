@@ -61,6 +61,9 @@ Le client aimerait déjà tester la gestion des tables et des réservations dans
 
 ## X. Prototype/MVP
 La première itération permettra de tester la gestion des tables, des commandes et des réservations. Monsieur Gourmet et son équipe de salle sauront gérer les réservations et suivre l’occupation des tables en temps réel.
+
 Pour cela, il faudra créer une réservation avec les informations sur le client et savoir les obtenir rapidement. La réservation doit être modifiable ou annulable par l’équipe de salle. Les tables doivent avoir un code couleur pour leur état (vert : table libre, rouge : table occupée, jaune : table réservée) et on doit être capable de les regrouper pour les grands groupes en leur attribuant un seul numéro (le plus petit entre toutes les tables) et qu’elles apparaissent sur l’interface graphique comme dans le restaurant. On doit pouvoir associer chaque commande à un numéro de table, chacune d’elles doit être composée de plats ainsi que l’avancement de ceux-ci pour informer la cuisine et la salle. 
+
 Pour tester le bon fonctionnement du projet, une journée sera réalisée en conditions réelles en s’assurant que le personnel a été formé avant tout et nous prendrons  note des retours de Monsieur Gourmet et de son équipe.
+
 En fonction des retours obtenus pendant le test, des modifications pourront être faites pour répondre aux demandes. Le développement des fonctionnalités de gestion des statistiques (le nombre de tables occupées chaque soir ainsi que le nombre de commandes passées…) se poursuivra par la suite. Enfin, nous finaliserons l’esthétique du projet en respectant les préférences du client.
