@@ -60,10 +60,13 @@ Le projet est prévu sur une période de 5 à 6 mois pour être prêt pour la ha
 Le client aimerait déjà tester la gestion des tables et des réservations dans 3 mois et après 2 à 3 mois de plus, avoir la version finale avec les statistiques et l’interface graphique.
 
 ## X. Prototype/MVP
-La première itération permettra de tester la gestion des tables, des commandes et des réservations. Monsieur Gourmet et son équipe de salle sauront gérer les réservations et suivre l’occupation des tables en temps réel.
+La première itération permettra de tester la gestion des tables et des commandes. Monsieur Gourmet et son équipe de salle sauront suivre l’occupation des tables en temps réel ainsi que consulter les commandes de celles-ci.
 
-Pour cela, il faudra créer une réservation avec les informations sur le client et savoir les obtenir rapidement. La réservation doit être modifiable ou annulable par l’équipe de salle. Les tables doivent avoir un code couleur pour leur état (vert : table libre, rouge : table occupée, jaune : table réservée) et on doit être capable de les regrouper pour les grands groupes en leur attribuant un seul numéro (le plus petit entre toutes les tables) et qu’elles apparaissent sur l’interface graphique comme dans le restaurant. On doit pouvoir associer chaque commande à un numéro de table, chacune d’elles doit être composée de plats ainsi que l’avancement de ceux-ci pour informer la cuisine et la salle. 
+Pour cela, il faudra avoir accès à l'état des tables (libres, occupé). Il faudra pouvoir associer chaque commande à un numéro de table, chacune d’elles doit être composée des plats souhaités, ainsi que de leurs avancements en cuisine pour un suivi plus facile en salle.
 
-Pour tester le bon fonctionnement du projet, une journée sera réalisée en conditions réelles en s’assurant que le personnel a été formé avant tout et nous prendrons  note des retours de Monsieur Gourmet et de son équipe.
+La deuxième itération permettra de regrouper des tables pour les grands groupes en leur attribuant un seul numéro (le plus petit entre toutes les tables) et les séparer après ainsi que de créer une réservation avec les informations sur le client et savoir les obtenir rapidement. La réservation doit être modifiable ou annulable par l’équipe de salle. 
 
-En fonction des retours obtenus pendant le test, des modifications pourront être faites pour répondre aux demandes. Le développement des fonctionnalités de gestion des statistiques (le nombre de tables occupées chaque soir ainsi que le nombre de commandes passées…) se poursuivra par la suite. Enfin, nous finaliserons l’esthétique du projet en respectant les préférences du client.
+Enfin, nous finaliserons l’esthétique du projet en respectant les préférences du client telles que pouvoir distinguer l'état des tables par un code couleur ainsi qu'une vue d'ensemble de la salle telle qu'elle est. 
+Le développement des fonctionnalités de gestion des statistiques (le nombre de tables occupées chaque soir ainsi que le nombre de commandes passées…) se poursuivra par la suite.
+
+Pour s’assurer que nous allons dans la bonne direction, après chaque étape, un essai de l’application sera réalisé en conditions réelles en s’assurant que le personnel a été formé à son utilisation au préalable. Nous prendrons ensuite note des feedbacks détaillés de Monsieur Gourmet et son équipe. Ceux-ci seront pris en compte dans chaque nouvelle itération pour adapter au maximum l’application aux besoins du client.
