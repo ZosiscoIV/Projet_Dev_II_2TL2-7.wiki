@@ -1,1 +1,1 @@
-specs
+[specs](https://github.com/ZosiscoIV/Projet_Dev_II_2TL2-7/blob/main/specsA_L.py)
