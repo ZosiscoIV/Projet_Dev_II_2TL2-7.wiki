@@ -1,5 +1,11 @@
 Les tests réalisés couvrent les principales fonctionnalités de la classe Commande :
 
+[Lien du Excel](https://github.com/ZosiscoIV/Projet_Dev_II_2TL2-7/blob/main/test/valid_A.xlsx)
+
+[Lien des tests](https://github.com/ZosiscoIV/Projet_Dev_II_2TL2-7/blob/main/test/valid_A.py)
+
+[Lien de la Class](https://github.com/ZosiscoIV/Projet_Dev_II_2TL2-7/blob/main/src/commande.py)
+
 ## Création d’une commande
 
 Confirme que l’état initial de la commande est correctement défini ("C" pour Commandée ou "P" pour Prête`).
