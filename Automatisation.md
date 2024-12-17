@@ -1,0 +1,1 @@
+Les tests sont automatisés lors de chaque commit
